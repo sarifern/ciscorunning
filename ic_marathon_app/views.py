@@ -19,7 +19,7 @@ import uuid
 
 WTAPI = WebexTeamsAPI(access_token=os.environ.get("WT_TOKEN"))
 
-DATE_START = datetime(2026, 12, 11, 0, 0, 0).replace(
+DATE_START = datetime(2026, 12, 10, 0, 0, 0).replace(
     tzinfo=tz.timezone("America/Mexico_City")
 )
 DATE_END = datetime(2027, 1, 7, 0, 0, 0).replace(
