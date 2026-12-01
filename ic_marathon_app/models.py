@@ -1110,6 +1110,7 @@ def save_workout(sender, instance, **kwargs):
     profile = instance.belongs_to
     profile.distance += Decimal(instance.distance)
     if instance.is_gift:
+        profile.save()
         return
     # Track first workout date
     # Use database timezone (respects Django TIME_ZONE setting)
